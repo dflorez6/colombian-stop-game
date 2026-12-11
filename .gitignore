@@ -1,22 +1,42 @@
 # Dependencies
 node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+build/
+.next/
+out/
+.turbo/
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+playwright/.cache/
 
 # Environment variables
 .env
 .env.*
 !.env.example
-
-# Build output
-dist/
-.output/
-.nuxt/
-
-# Testing
-coverage/
+!.env.*.example
 
 # Logs
 *.log
+logs/
 
-# Operating system files
+# Deployment tooling
+.vercel/
+
+# Operating system
 .DS_Store
 Thumbs.db
+
+# Editor
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
